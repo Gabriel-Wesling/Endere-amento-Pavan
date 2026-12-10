@@ -6,7 +6,7 @@ Aplicação web para consultar endereços a partir do CEP e gerar uma etiqueta d
 
 > Preencher este campo depois da publicação:
 >
-> **Link:** https://SEU-LINK-DE-PUBLICACAO
+> **Link:** http://localhost:5173/
 
 ## Tecnologias utilizadas
 
