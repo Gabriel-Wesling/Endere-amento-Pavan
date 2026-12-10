@@ -6,7 +6,7 @@ Aplicação web para consultar endereços a partir do CEP e gerar uma etiqueta d
 
 > Preencher este campo depois da publicação:
 >
-> **Link:** http://localhost:5173/
+> **Link:** https://cep-etiqueta-rapida-pavan.vercel.app/
 
 ## Tecnologias utilizadas
 
